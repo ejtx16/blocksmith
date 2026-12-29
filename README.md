@@ -144,5 +144,5 @@ Placeholders, for arguments and files:
 - `src/pm.js`, `src/npm-registry.js`: package managers, and Node.js compatibility
 - `src/project-docs.js`: writes the README and glossary of new projects
 - `stacks/`: built-in stacks
-- `assets/`: the logo, plus the README banner and the icon for light and dark
+- `assets/`: the icon, and the README banner for light and dark
 - `npm test`: runs the tests. [CI](.github/workflows/ci.yml) runs them on macOS and Windows
