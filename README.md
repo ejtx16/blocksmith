@@ -1,6 +1,6 @@
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.svg">
-  <img src="assets/banner.svg" alt="blocksmith" width="100%">
+  <img src="assets/banner.svg" alt="blocksmith" width="560">
 </picture>
 
 A CLI agent that scaffolds a project for any tech stack. It reads the current docs through Context7, runs the official scaffolder, then writes a `README.md` and a `GLOSSARY.md` for the new project.
@@ -144,5 +144,5 @@ Placeholders, for arguments and files:
 - `src/pm.js`, `src/npm-registry.js`: package managers, and Node.js compatibility
 - `src/project-docs.js`: writes the README and glossary of new projects
 - `stacks/`: built-in stacks
-- `assets/`: the README banner and the icon, for light and dark
+- `assets/`: the logo, plus the README banner and the icon for light and dark
 - `npm test`: runs the tests. [CI](.github/workflows/ci.yml) runs them on macOS and Windows
