@@ -15,18 +15,29 @@ Terms are explained in [GLOSSARY.md](GLOSSARY.md).
 
 ## Install
 
-The steps are the same in Terminal on macOS and in PowerShell on Windows. Run them in this folder:
+Run this in any folder, in Terminal on macOS or PowerShell on Windows. You need Node.js and Git:
 
 ```sh
-npm pack
-npm install -g ./blocksmith-1.0.0.tgz
+npm install -g github:ejtx16/blocksmith
 ```
 
-- **Install from this folder only:** `blocksmith` on the npm registry is someone else's package
+- **Keep the `github:` part:** plain `blocksmith` on the npm registry is someone else's package
+- **Update it:** run the same command again
 - **Check it:** `blocksmith --version`
 - **Permission error on macOS:** install Node with nvm or Homebrew instead of using `sudo`
 - **Script error in PowerShell:** if Windows blocks `blocksmith.ps1`, type `blocksmith.cmd` instead
 - **Remove it:** `npm uninstall -g blocksmith`
+
+To install your own copy after changing the code:
+
+```sh
+git clone https://github.com/ejtx16/blocksmith.git
+cd blocksmith
+npm pack
+npm install -g ./blocksmith-1.0.0.tgz
+```
+
+- **`Invalid package, must have name and version`:** `npm pack` ran outside the `blocksmith` folder. Run `cd blocksmith` first
 
 ## Use
 
