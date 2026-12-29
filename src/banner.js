@@ -1,6 +1,6 @@
 import { styleText } from 'node:util';
 
-const LOGO = [' ▄████████▄', ' ██  ██  ██', ' ▀████████▀'];
+const LOGO = [' ▄██████▄', ' ████████', ' ▀██████▀'];
 
 /** Violet marks the logo. This shade (#a08ae8) shows up on light and dark terminals. */
 function accent(text) {
@@ -8,8 +8,8 @@ function accent(text) {
   return exact ? `\x1b[38;2;160;138;232m${text}\x1b[39m` : styleText('magenta', text);
 }
 
-/** The logo for terminals: a block with two eyes, with the name beside it. */
+/** The logo for terminals: a solid block with the name beside it. */
 export function banner(tagline) {
-  const [top, eyes, bottom] = LOGO;
-  return [accent(top), `${accent(eyes)}   blocksmith`, `${accent(bottom)}   ${styleText('dim', tagline)}`].join('\n');
+  const [top, middle, bottom] = LOGO;
+  return [accent(top), `${accent(middle)}   blocksmith`, `${accent(bottom)}   ${styleText('dim', tagline)}`].join('\n');
 }
