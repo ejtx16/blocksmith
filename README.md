@@ -1,6 +1,6 @@
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.svg">
-  <img src="assets/banner.svg" alt="blocksmith" width="560">
+  <img src="assets/banner.svg" alt="blocksmith" width="100%">
 </picture>
 
 A CLI agent that scaffolds a project for any tech stack. It reads the current docs through Context7, runs the official scaffolder, then writes a `README.md` and a `GLOSSARY.md` for the new project.

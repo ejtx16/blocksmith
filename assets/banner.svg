@@ -1,6 +1,6 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 721 200" role="img" aria-labelledby="t">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1080 200" role="img" aria-labelledby="t">
   <title id="t">blocksmith: scaffold a project for any tech stack</title>
-  <rect width="721" height="200" rx="36" fill="#f0efea"/>
+  <rect width="1080" height="200" rx="36" fill="#f0efea"/>
   <!-- the block -->
   <g transform="translate(36 34) scale(1.375)"><clipPath id="b"><path d="M41.74 6.13Q48 3 54.26 6.13L81.74 19.87Q88 23 88 30L88 66Q88 73 81.74 76.13L54.26 89.87Q48 93 41.74 89.87L14.26 76.13Q8 73 8 66L8 30Q8 23 14.26 19.87Z"/></clipPath><g clip-path="url(#b)"><path fill="#6f58c9" d="M41.74 6.13Q48 3 54.26 6.13L81.74 19.87Q88 23 88 30L88 66Q88 73 81.74 76.13L54.26 89.87Q48 93 41.74 89.87L14.26 76.13Q8 73 8 66L8 30Q8 23 14.26 19.87Z"/><path fill="#b9a6ff" d="M48 3L88 23L48 43L8 23Z"/><path fill="#6f58c9" d="M8 23L48 43L48 93L8 73Z"/><path fill="#5b3cc4" d="M48 43L88 23L88 73L48 93Z"/></g></g>
   <!-- DM Sans, as outlines -->
