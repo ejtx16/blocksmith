@@ -1,0 +1,82 @@
+{
+  "id": "fastapi",
+  "name": "FastAPI",
+  "description": "FastAPI service with a health check and a test",
+  "aliases": [],
+  "requires": [
+    "python"
+  ],
+  "docs": {
+    "library": "/fastapi/fastapi",
+    "query": "first steps: create an app and run it with fastapi dev",
+    "expect": [
+      "fastapi dev",
+      "FastAPI()"
+    ]
+  },
+  "steps": [
+    {
+      "type": "copy",
+      "from": "template"
+    },
+    {
+      "type": "run",
+      "cmd": "{{python}}",
+      "args": [
+        "-m",
+        "venv",
+        ".venv"
+      ],
+      "phase": "install"
+    },
+    {
+      "type": "run",
+      "cmd": "{{venvPython}}",
+      "args": [
+        "-m",
+        "pip",
+        "install",
+        "--disable-pip-version-check",
+        "-r",
+        "requirements.txt"
+      ],
+      "phase": "install"
+    }
+  ],
+  "commands": [
+    {
+      "run": "{{venvPython}} -m fastapi dev app/main.py",
+      "description": "Start the development server"
+    },
+    {
+      "run": "{{venvPython}} -m pytest",
+      "description": "Run the tests"
+    }
+  ],
+  "glossary": [
+    {
+      "term": "Path operation",
+      "definition": "A function that answers one URL and HTTP method."
+    },
+    {
+      "term": "Pydantic model",
+      "definition": "A class that describes and checks the data in requests and responses."
+    },
+    {
+      "term": "OpenAPI",
+      "definition": "The standard description of the API. FastAPI shows it as a page at `/docs`."
+    },
+    {
+      "term": "Async",
+      "definition": "Code that lets the server handle other requests while it waits."
+    },
+    {
+      "term": "Virtual environment",
+      "definition": "The `.venv` folder, which keeps this project's packages apart from other projects."
+    },
+    {
+      "term": "pip",
+      "definition": "Python's package installer."
+    }
+  ]
+}

@@ -1,0 +1,70 @@
+{
+  "id": "react",
+  "name": "React",
+  "description": "React single-page app with TypeScript and Vite",
+  "aliases": [
+    "react-ts",
+    "reactjs",
+    "react-vite"
+  ],
+  "requires": [
+    "node"
+  ],
+  "docs": {
+    "library": "/vitejs/vite",
+    "query": "scaffold a new project from the command line with a template",
+    "expect": [
+      "create vite"
+    ]
+  },
+  "steps": [
+    {
+      "type": "create",
+      "pkg": "vite@latest",
+      "args": [
+        "{{name}}",
+        "--template",
+        "react-ts",
+        "--no-interactive"
+      ]
+    },
+    {
+      "type": "install"
+    }
+  ],
+  "commands": [],
+  "glossary": [
+    {
+      "term": "Component",
+      "definition": "A reusable piece of interface with its own markup, logic and state."
+    },
+    {
+      "term": "JSX",
+      "definition": "HTML-like syntax for describing interface inside JavaScript or TypeScript."
+    },
+    {
+      "term": "Props",
+      "definition": "Values that a parent component passes to a child."
+    },
+    {
+      "term": "State",
+      "definition": "Data that a component remembers. Changing it renders the component again."
+    },
+    {
+      "term": "Hook",
+      "definition": "A function such as `useState` that gives a component state or another React feature."
+    },
+    {
+      "term": "Vite",
+      "definition": "The development server and build tool."
+    },
+    {
+      "term": "Hot module replacement (HMR)",
+      "definition": "Updating changed code in the open browser page without a full reload."
+    },
+    {
+      "term": "TypeScript",
+      "definition": "JavaScript with types that are checked before the code runs."
+    }
+  ]
+}

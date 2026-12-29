@@ -1,0 +1,61 @@
+{
+  "id": "astro",
+  "name": "Astro",
+  "description": "Astro site for content-driven pages",
+  "aliases": [],
+  "requires": [
+    "node"
+  ],
+  "docs": {
+    "library": "/withastro/docs",
+    "query": "create a new Astro project with the CLI wizard",
+    "expect": [
+      "create astro"
+    ]
+  },
+  "steps": [
+    {
+      "type": "create",
+      "pkg": "astro@latest",
+      "args": [
+        "{{name}}",
+        "--template",
+        "minimal",
+        "--no-install",
+        "--no-git",
+        "--skip-houston",
+        "--yes"
+      ]
+    },
+    {
+      "type": "install"
+    }
+  ],
+  "commands": [],
+  "glossary": [
+    {
+      "term": "Astro component",
+      "definition": "A `.astro` file that renders to HTML with no browser JavaScript by default."
+    },
+    {
+      "term": "Island",
+      "definition": "An interactive component on a page that is otherwise static."
+    },
+    {
+      "term": "Content collection",
+      "definition": "A typed set of content files, such as blog posts."
+    },
+    {
+      "term": "Integration",
+      "definition": "A plugin that adds a framework or feature to Astro."
+    },
+    {
+      "term": "File-based routing",
+      "definition": "Files and folders in the project decide the URLs of the site."
+    },
+    {
+      "term": "Static site generation (SSG)",
+      "definition": "Building pages as HTML files ahead of time."
+    }
+  ]
+}

@@ -1,0 +1,69 @@
+{
+  "id": "vue",
+  "name": "Vue",
+  "description": "Vue 3 app with TypeScript, Vue Router and Pinia",
+  "aliases": [
+    "vuejs",
+    "vue3"
+  ],
+  "requires": [
+    "node"
+  ],
+  "docs": {
+    "library": "/vuejs/docs",
+    "query": "create a new Vue application from the command line",
+    "expect": [
+      "create vue"
+    ]
+  },
+  "steps": [
+    {
+      "type": "create",
+      "pkg": "vue@latest",
+      "args": [
+        "{{name}}",
+        "--ts",
+        "--router",
+        "--pinia"
+      ]
+    },
+    {
+      "type": "install"
+    }
+  ],
+  "commands": [],
+  "glossary": [
+    {
+      "term": "Component",
+      "definition": "A reusable piece of interface with its own markup, logic and state."
+    },
+    {
+      "term": "Single-file component",
+      "definition": "A `.vue` file that holds the template, logic and styles of one component."
+    },
+    {
+      "term": "Composition API",
+      "definition": "Vue's way of organising component logic with functions such as `ref` and `computed`."
+    },
+    {
+      "term": "Ref",
+      "definition": "A reactive value. The page updates when it changes."
+    },
+    {
+      "term": "Vue Router",
+      "definition": "The library that maps URLs to views."
+    },
+    {
+      "term": "Pinia",
+      "definition": "The library that shares state between components."
+    },
+    {
+      "term": "Vite",
+      "definition": "The development server and build tool."
+    },
+    {
+      "term": "Hot module replacement (HMR)",
+      "definition": "Updating changed code in the open browser page without a full reload."
+    }
+  ]
+}

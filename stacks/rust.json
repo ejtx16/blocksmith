@@ -1,0 +1,68 @@
+{
+  "id": "rust",
+  "name": "Rust",
+  "description": "Rust command-line program",
+  "aliases": [
+    "cargo"
+  ],
+  "requires": [
+    "cargo"
+  ],
+  "docs": {
+    "library": "/rust-lang/cargo",
+    "query": "create a new package with cargo new",
+    "expect": [
+      "cargo new"
+    ]
+  },
+  "steps": [
+    {
+      "type": "run",
+      "cmd": "cargo",
+      "args": [
+        "new",
+        "{{name}}",
+        "--vcs",
+        "none"
+      ],
+      "in": "parent"
+    },
+    {
+      "type": "write",
+      "path": ".gitignore",
+      "content": "/target\n"
+    }
+  ],
+  "commands": [
+    {
+      "run": "cargo run",
+      "description": "Build and start the program"
+    },
+    {
+      "run": "cargo test",
+      "description": "Run the tests"
+    },
+    {
+      "run": "cargo build --release",
+      "description": "Make an optimised build"
+    }
+  ],
+  "glossary": [
+    {
+      "term": "Cargo",
+      "definition": "Rust's build tool and package manager."
+    },
+    {
+      "term": "Crate",
+      "definition": "A Rust package or library."
+    },
+    {
+      "term": "Ownership",
+      "definition": "The rule that each value has one owner, which keeps memory safe without a garbage collector."
+    },
+    {
+      "term": "Borrowing",
+      "definition": "Using a value through a reference without taking ownership."
+    }
+  ]
+}

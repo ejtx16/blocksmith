@@ -1,0 +1,75 @@
+{
+  "id": "next",
+  "name": "Next.js",
+  "description": "Next.js app with the App Router, TypeScript and Tailwind CSS",
+  "aliases": [
+    "nextjs"
+  ],
+  "requires": [
+    "node"
+  ],
+  "docs": {
+    "library": "/vercel/next.js",
+    "query": "create a new app with create-next-app",
+    "expect": [
+      "create-next-app"
+    ]
+  },
+  "steps": [
+    {
+      "type": "create",
+      "pkg": "next-app@latest",
+      "args": [
+        "{{name}}",
+        "--yes",
+        "--ts",
+        "--app",
+        "--src-dir",
+        "--tailwind",
+        "--eslint",
+        "--use-{{pm}}",
+        "--skip-install",
+        "--disable-git",
+        "--no-agent-feedback"
+      ]
+    },
+    {
+      "type": "install"
+    }
+  ],
+  "commands": [],
+  "glossary": [
+    {
+      "term": "App Router",
+      "definition": "The routing system in which folders inside `app` become URLs."
+    },
+    {
+      "term": "Server Component",
+      "definition": "A React component that runs only on the server. This is the default."
+    },
+    {
+      "term": "Client Component",
+      "definition": "A component marked `'use client'` that can use state and browser features."
+    },
+    {
+      "term": "Layout",
+      "definition": "Interface that stays in place around several pages."
+    },
+    {
+      "term": "Tailwind CSS",
+      "definition": "A set of small CSS classes for styling directly in the markup."
+    },
+    {
+      "term": "Server-side rendering (SSR)",
+      "definition": "Building the page's HTML on the server for each request."
+    },
+    {
+      "term": "Static site generation (SSG)",
+      "definition": "Building pages as HTML files ahead of time."
+    },
+    {
+      "term": "Hydration",
+      "definition": "Attaching interactivity in the browser to HTML that the server already rendered."
+    }
+  ]
+}

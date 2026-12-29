@@ -1,0 +1,69 @@
+{
+  "id": "sveltekit",
+  "name": "SvelteKit",
+  "description": "SvelteKit app with TypeScript",
+  "aliases": [
+    "svelte",
+    "svelte-kit"
+  ],
+  "requires": [
+    "node"
+  ],
+  "docs": {
+    "library": "/sveltejs/kit",
+    "query": "create a new SvelteKit project from the command line",
+    "expect": [
+      "sv create"
+    ]
+  },
+  "steps": [
+    {
+      "type": "exec",
+      "pkg": "sv@latest",
+      "args": [
+        "create",
+        "{{name}}",
+        "--template",
+        "minimal",
+        "--types",
+        "ts",
+        "--no-add-ons",
+        "--no-install"
+      ]
+    },
+    {
+      "type": "install"
+    }
+  ],
+  "commands": [],
+  "glossary": [
+    {
+      "term": "Component",
+      "definition": "A reusable piece of interface with its own markup, logic and state."
+    },
+    {
+      "term": "Rune",
+      "definition": "A Svelte keyword that starts with `$`, such as `$state`, and makes values reactive."
+    },
+    {
+      "term": "Load function",
+      "definition": "Code that fetches the data for a page before it renders."
+    },
+    {
+      "term": "Adapter",
+      "definition": "A plugin that prepares the build for one kind of hosting."
+    },
+    {
+      "term": "File-based routing",
+      "definition": "Files and folders in the project decide the URLs of the site."
+    },
+    {
+      "term": "Server-side rendering (SSR)",
+      "definition": "Building the page's HTML on the server for each request."
+    },
+    {
+      "term": "Hydration",
+      "definition": "Attaching interactivity in the browser to HTML that the server already rendered."
+    }
+  ]
+}

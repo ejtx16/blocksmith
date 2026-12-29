@@ -1,0 +1,58 @@
+{
+  "id": "nestjs",
+  "name": "NestJS",
+  "description": "NestJS server with TypeScript",
+  "aliases": [
+    "nest"
+  ],
+  "requires": [
+    "node"
+  ],
+  "docs": {
+    "library": "/nestjs/docs.nestjs.com",
+    "query": "create a new project with the Nest CLI",
+    "expect": [
+      "nest new"
+    ]
+  },
+  "steps": [
+    {
+      "type": "exec",
+      "pkg": "@nestjs/cli@latest",
+      "args": [
+        "new",
+        "{{name}}",
+        "--package-manager",
+        "{{pm}}",
+        "--skip-install",
+        "--skip-git"
+      ]
+    },
+    {
+      "type": "install"
+    }
+  ],
+  "commands": [],
+  "glossary": [
+    {
+      "term": "Module",
+      "definition": "A class that groups related controllers and providers."
+    },
+    {
+      "term": "Controller",
+      "definition": "A class that receives requests and returns responses."
+    },
+    {
+      "term": "Provider",
+      "definition": "A class, often a service, that Nest creates and shares."
+    },
+    {
+      "term": "Decorator",
+      "definition": "A marker such as `@Get()` that attaches meaning to a class or method."
+    },
+    {
+      "term": "Dependency injection",
+      "definition": "Nest creates the providers that a class asks for and passes them in."
+    }
+  ]
+}

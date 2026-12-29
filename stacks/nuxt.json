@@ -1,0 +1,74 @@
+{
+  "id": "nuxt",
+  "name": "Nuxt",
+  "description": "Nuxt app with Vue and TypeScript",
+  "aliases": [
+    "nuxtjs",
+    "nuxt3",
+    "nuxt4"
+  ],
+  "requires": [
+    "node"
+  ],
+  "docs": {
+    "library": "/nuxt/nuxt",
+    "query": "create a new Nuxt project from the command line",
+    "expect": [
+      "nuxi",
+      "create nuxt",
+      "nuxt@latest init"
+    ]
+  },
+  "steps": [
+    {
+      "type": "exec",
+      "pkg": "nuxi@latest",
+      "args": [
+        "init",
+        "{{name}}",
+        "--template=minimal",
+        "--packageManager={{pm}}",
+        "--no-install",
+        "--no-gitInit"
+      ]
+    },
+    {
+      "type": "install"
+    }
+  ],
+  "commands": [],
+  "glossary": [
+    {
+      "term": "Component",
+      "definition": "A reusable piece of interface with its own markup, logic and state."
+    },
+    {
+      "term": "Auto-import",
+      "definition": "Nuxt makes components and helper functions available without `import` lines."
+    },
+    {
+      "term": "Composable",
+      "definition": "A reusable function that holds Vue state or logic."
+    },
+    {
+      "term": "Nitro",
+      "definition": "The server engine that runs a Nuxt app."
+    },
+    {
+      "term": "Module",
+      "definition": "A package that adds a feature to Nuxt."
+    },
+    {
+      "term": "File-based routing",
+      "definition": "Files and folders in the project decide the URLs of the site."
+    },
+    {
+      "term": "Server-side rendering (SSR)",
+      "definition": "Building the page's HTML on the server for each request."
+    },
+    {
+      "term": "Hydration",
+      "definition": "Attaching interactivity in the browser to HTML that the server already rendered."
+    }
+  ]
+}

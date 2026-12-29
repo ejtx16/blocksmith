@@ -1,0 +1,70 @@
+{
+  "id": "express",
+  "name": "Express",
+  "description": "Express REST API with TypeScript and a health check",
+  "aliases": [
+    "node",
+    "node-express",
+    "express-ts",
+    "expressjs"
+  ],
+  "requires": [
+    "node"
+  ],
+  "docs": {
+    "library": "/expressjs/express",
+    "query": "basic Express app with routes and listen",
+    "expect": [
+      "express()"
+    ]
+  },
+  "steps": [
+    {
+      "type": "copy",
+      "from": "template"
+    },
+    {
+      "type": "add",
+      "packages": [
+        "express"
+      ]
+    },
+    {
+      "type": "add",
+      "packages": [
+        "typescript",
+        "tsx",
+        "@types/node",
+        "@types/express"
+      ],
+      "dev": true
+    }
+  ],
+  "commands": [],
+  "glossary": [
+    {
+      "term": "Route",
+      "definition": "A URL and HTTP method, with the function that answers it."
+    },
+    {
+      "term": "Middleware",
+      "definition": "A function that runs on a request before the route does."
+    },
+    {
+      "term": "REST API",
+      "definition": "A web service whose URLs stand for things and whose HTTP methods act on them."
+    },
+    {
+      "term": "Endpoint",
+      "definition": "One URL that a program can call."
+    },
+    {
+      "term": "Health check",
+      "definition": "An endpoint that shows whether the server is running."
+    },
+    {
+      "term": "TypeScript",
+      "definition": "JavaScript with types that are checked before the code runs."
+    }
+  ]
+}

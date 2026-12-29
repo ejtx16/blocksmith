@@ -1,0 +1,22 @@
+{
+  "name": "blocksmith",
+  "version": "1.0.0",
+  "description": "CLI agent that scaffolds a project for any tech stack, using live Context7 docs, and writes its README and GLOSSARY.",
+  "type": "module",
+  "bin": { "blocksmith": "bin/blocksmith.js" },
+  "files": ["assets", "bin", "src", "stacks", "README.md", "GLOSSARY.md", "LICENSE"],
+  "engines": { "node": ">=20.17" },
+  "scripts": {
+    "test": "node --test test/units.test.js test/agent.test.js test/cli.test.js",
+    "start": "node bin/blocksmith.js"
+  },
+  "keywords": ["cli", "agent", "scaffold", "boilerplate", "context7", "react", "vue", "angular"],
+  "license": "MIT",
+  "dependencies": {
+    "@anthropic-ai/sdk": "^1.25.0",
+    "@clack/prompts": "^1.9.1",
+    "cross-spawn": "^7.0.6",
+    "semver": "^7.7.0",
+    "zod": "^4.6.7"
+  }
+}

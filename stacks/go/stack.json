@@ -1,0 +1,65 @@
+{
+  "id": "go",
+  "name": "Go",
+  "description": "Go web server that uses only the standard library",
+  "aliases": [
+    "golang"
+  ],
+  "requires": [
+    "go"
+  ],
+  "docs": {
+    "library": "/golang/go",
+    "query": "create a module with go mod init and an http server",
+    "expect": [
+      "go mod init"
+    ]
+  },
+  "steps": [
+    {
+      "type": "copy",
+      "from": "template"
+    },
+    {
+      "type": "run",
+      "cmd": "go",
+      "args": [
+        "mod",
+        "init",
+        "{{name}}"
+      ]
+    }
+  ],
+  "commands": [
+    {
+      "run": "go run .",
+      "description": "Start the server"
+    },
+    {
+      "run": "go test ./...",
+      "description": "Run the tests"
+    },
+    {
+      "run": "go build",
+      "description": "Build the program"
+    }
+  ],
+  "glossary": [
+    {
+      "term": "Module",
+      "definition": "A set of Go packages with one version, described by `go.mod`."
+    },
+    {
+      "term": "Package",
+      "definition": "A folder of Go files that are compiled together."
+    },
+    {
+      "term": "Goroutine",
+      "definition": "A lightweight thread that the Go runtime manages."
+    },
+    {
+      "term": "Handler",
+      "definition": "A function that answers an HTTP request."
+    }
+  ]
+}

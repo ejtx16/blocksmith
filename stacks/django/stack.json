@@ -1,0 +1,104 @@
+{
+  "id": "django",
+  "name": "Django",
+  "description": "Django site with its admin and a SQLite database",
+  "aliases": [],
+  "requires": [
+    "python"
+  ],
+  "docs": {
+    "library": "/django/django",
+    "query": "create a project with django-admin startproject",
+    "expect": [
+      "startproject"
+    ]
+  },
+  "steps": [
+    {
+      "type": "copy",
+      "from": "template"
+    },
+    {
+      "type": "run",
+      "cmd": "{{python}}",
+      "args": [
+        "-m",
+        "venv",
+        ".venv"
+      ],
+      "phase": "setup"
+    },
+    {
+      "type": "run",
+      "cmd": "{{venvPython}}",
+      "args": [
+        "-m",
+        "pip",
+        "install",
+        "--disable-pip-version-check",
+        "-r",
+        "requirements.txt"
+      ],
+      "phase": "setup"
+    },
+    {
+      "type": "run",
+      "cmd": "{{venvPython}}",
+      "args": [
+        "-m",
+        "django",
+        "startproject",
+        "config",
+        "."
+      ]
+    }
+  ],
+  "commands": [
+    {
+      "run": "{{venvPython}} manage.py migrate",
+      "description": "Create or update the database"
+    },
+    {
+      "run": "{{venvPython}} manage.py runserver",
+      "description": "Start the development server"
+    },
+    {
+      "run": "{{venvPython}} manage.py test",
+      "description": "Run the tests"
+    }
+  ],
+  "glossary": [
+    {
+      "term": "Project",
+      "definition": "The whole site, with its settings in `config`."
+    },
+    {
+      "term": "App",
+      "definition": "A part of the site with one job, made with `manage.py startapp`."
+    },
+    {
+      "term": "Model",
+      "definition": "A Python class that describes one database table."
+    },
+    {
+      "term": "Migration",
+      "definition": "A file that records a change to the database structure."
+    },
+    {
+      "term": "View",
+      "definition": "A function or class that turns a request into a response."
+    },
+    {
+      "term": "Admin",
+      "definition": "The built-in site for editing data."
+    },
+    {
+      "term": "Virtual environment",
+      "definition": "The `.venv` folder, which keeps this project's packages apart from other projects."
+    },
+    {
+      "term": "pip",
+      "definition": "Python's package installer."
+    }
+  ]
+}

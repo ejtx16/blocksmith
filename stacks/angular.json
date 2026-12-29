@@ -1,0 +1,71 @@
+{
+  "id": "angular",
+  "name": "Angular",
+  "description": "Angular app with routing, TypeScript and the Angular CLI",
+  "aliases": [
+    "ng",
+    "angularjs"
+  ],
+  "requires": [
+    "node"
+  ],
+  "docs": {
+    "library": "/websites/angular_dev",
+    "query": "create a new project with the Angular CLI ng new",
+    "expect": [
+      "ng new"
+    ]
+  },
+  "steps": [
+    {
+      "type": "exec",
+      "pkg": "@angular/cli@latest",
+      "args": [
+        "new",
+        "{{name}}",
+        "--defaults",
+        "--interactive=false",
+        "--routing",
+        "--style=css",
+        "--ssr=false",
+        "--skip-install",
+        "--skip-git",
+        "--package-manager={{pm}}"
+      ]
+    },
+    {
+      "type": "install"
+    }
+  ],
+  "commands": [],
+  "glossary": [
+    {
+      "term": "Component",
+      "definition": "A reusable piece of interface with its own markup, logic and state."
+    },
+    {
+      "term": "Template",
+      "definition": "The HTML of a component, with Angular syntax for data and events."
+    },
+    {
+      "term": "Signal",
+      "definition": "A value that tells Angular what to update when it changes."
+    },
+    {
+      "term": "Service",
+      "definition": "A class for logic or data that several components share."
+    },
+    {
+      "term": "Dependency injection",
+      "definition": "Angular creates the services that a class asks for and passes them in."
+    },
+    {
+      "term": "Directive",
+      "definition": "An attribute that changes how an element looks or behaves."
+    },
+    {
+      "term": "Angular CLI",
+      "definition": "The `ng` command, which generates code and builds, serves and tests the app."
+    }
+  ]
+}
